@@ -94,7 +94,9 @@
     "proposeDesc": "병원, 학회, 과별 초청을 환영합니다. 영상의학, 외과, 일반 임상 청중 대상으로 진행한 경험이 있습니다.",
     "proposeContact": "강의 제안하기",
     "participants": "명 참가",
-    "testimonials": "현장의 목소리"
+    "testimonials": "현장의 목소리",
+    "empty": "강의 후기가 곧 이곳에 올라옵니다.",
+    "backToLectures": "강의 목록"
   },
   "guide": {
     "nav": {
