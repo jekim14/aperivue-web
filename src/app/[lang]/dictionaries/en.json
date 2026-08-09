@@ -94,7 +94,9 @@
     "proposeDesc": "Open to invitations from hospitals, academic societies, and departments. We've run lectures for radiology, surgery, and general clinical audiences.",
     "proposeContact": "Propose a lecture",
     "participants": "participants",
-    "testimonials": "Voices from the room"
+    "testimonials": "Voices from the room",
+    "empty": "Lecture recaps will appear here soon.",
+    "backToLectures": "All lectures"
   },
   "guide": {
     "nav": {
